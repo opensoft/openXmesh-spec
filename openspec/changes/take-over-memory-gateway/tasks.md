@@ -6,9 +6,10 @@ start now. Part 3 waits for a release of openXfactory.
 
 ## 1. Agree
 
-- [ ] 1.1 **Owner:** decide whether the contracts move here, and whether the 57 untested examples may move as they are. Both questions are in the [proposal](proposal.md#for-the-owner-to-decide).
-- [ ] 1.2 Validate this change with the OpenSpec version that openXfactory pins, and open it for review.
-- [ ] 1.3 **Owner:** ratify the exact revision. Then link this proposal from task 2.4 of `move-contracts-to-components` in openXfactory.
+- [x] 1.1 **Owner:** decide whether the contracts move here. Yes, decided on 2026-12-31.
+- [ ] 1.2 **Owner:** decide whether the 57 untested examples may move as they are. The question is in the [proposal](proposal.md#for-the-owner-to-decide).
+- [ ] 1.3 Validate this change with the OpenSpec version that openXfactory pins, and open it for review.
+- [ ] 1.4 **Owner:** ratify the exact revision. Then link this proposal from task 2.4 of `move-contracts-to-components` in openXfactory.
 
 ## 2. Protect the repositories
 

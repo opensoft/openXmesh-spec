@@ -39,16 +39,17 @@ layout, the protection and the order. The [next steps](tasks.md) say what to do 
 - **Any change to a rule, a schema or an example.**
 - **The routing package.** Its content and its dependencies stay as they are.
 
+## Decided by the owner
+
+- **The contracts move here** (2026-12-31). This confirms the move rules. It replaces the owner's
+  answer in a draft list of openXmesh's work of 2026-12-30, which kept the contracts in openXfactory.
+  That list also gives openXmesh the service to build, and this part has not changed.
+
 ## For the owner to decide
 
-1. **Do the contracts really move here?** Two answers from the owner on 2026-12-30 disagree. The move
-   rules, which the owner ratified, say yes. In a draft list of openXmesh's work, saved later that day,
-   the owner's answer is that openXmesh builds the service and the contracts stay in openXfactory. This
-   proposal follows the ratified rules. If the contracts stay, close this proposal and give the trial to
-   another group.
-2. **May the 57 untested examples move as they are?** The
-   [move checks](https://github.com/opensoft/openXfactory/pull/1434) allow it when the proposal names
-   each one. The [file list](file-list.yaml) does, in its last two parts.
+- **May the 57 untested examples move as they are?** The
+  [move checks](https://github.com/opensoft/openXfactory/pull/1434) allow it when the proposal names
+  each one. The [file list](file-list.yaml) does, in its last two parts.
 
 ## Capabilities
 
