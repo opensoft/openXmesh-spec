@@ -18,10 +18,13 @@ examples can name each other as before.
 The spec file is copied straight to its place. Finishing this OpenSpec change must not rewrite it, so
 this change adds only the rules for holding a family.
 
+The move rules estimated 49 files for this group. The [file list](file-list.yaml) is the exact count:
+47 move. A test and two documents of openXfactory that are about the gateway stay there.
+
 A new manifest, `spec/contracts/manifest.yaml`, holds what the checks need:
 
 - each family file with its source commit and digest, and whether the family is still a copy or has
-  its official home here
+  its official home here. The checks read this state
 - the five shared copies, as used here and owned by openXfactory, in the form that openXfactory's
   `neutral-product-pin` requirements give
 - the examples that are not judged
@@ -30,7 +33,9 @@ It is outside the family's folders, because every file in those must be one that
 README stays an exact copy, so the note that it is a copy goes in the manifest and in the README of the
 spec leg.
 
-The reference code keeps its import name. It needs no `__init__.py`, and the wheel does not include it.
+The reference code keeps its import name, and the wheel does not include it. The code leg adds its own
+one-line `xfactory/__init__.py`. Without it, Python takes openXfactory's `xfactory` package whenever that
+is on the path too, and the check would quietly test the old copy.
 
 ## The checker
 
@@ -84,14 +89,29 @@ rule does nothing. No status check is required either.
 | --- | --- | --- |
 | openXmesh-spec | `.github/`, `contracts/`, `examples/` and `openspec/specs/memory-gateway/` | The checker, with the code leg at a named commit |
 | openXmesh-code | `.github/`, `scripts/`, `xfactory/` and the lock files for tests | The checker, with the spec leg at a named commit |
-| openXmesh | `.github/`, `contracts/` and both legs | The checker on the selected legs, and the existing pin check |
+| openXmesh | `.github/`, `contracts/`, `scripts/`, `.gitmodules`, `project.yaml` and both legs | The checker on the selected legs, and the existing pin check |
 
-`.github/` holds the code owners file itself. In all three repositories, the check also compares each
-shared copy with its digest in the manifest and refuses a copy that no family needs. Until the move
-lands, it compares each family file with its digest there too.
+`.github/` holds the code owners file itself. In openXmesh, the other files say where the legs come from
+and how the pins are checked. openXmesh merges nothing automatically, so the code owner's review protects
+the spec as well as openXfactory's review floor does today.
 
-The rulesets cover the whole organization, so the required checks need a ruleset for each repository.
-Administrators of the organization can bypass them, as they can for openXfactory today.
+The code of the new check is in the `scripts/` folder of the code leg. In all three repositories, the
+check runs the checker, prints how many examples are not judged, and refuses:
+
+- a shared copy that differs from its digest in the manifest, that is not listed, or that no family needs
+- shared copies from more than one release
+- a missing family file, and a file in the family's folders that the manifest does not name
+- until the move lands, a family file that differs from its digest in the manifest
+- after the first copy, a new entry in the list of examples that are not judged
+- a leg, a file or a tool that it cannot read. The existing pin check passes with a warning when it
+  cannot fetch the legs. The new check must fail.
+
+The check cannot see that somebody changed a file and its recorded digest together. The code owner's
+review covers that, and openXfactory compares the copies again when it selects a version.
+
+The code owner's review comes from rulesets for the whole organization. A required check needs a ruleset
+for each repository. Administrators of the organization can bypass both, as they can for openXfactory
+today.
 
 Each leg's check names the exact commit of the other leg, because a moving branch could turn a check red
 or green without a change here. Two legs cannot name each other's last commit, so the first copy goes
@@ -112,15 +132,16 @@ These belong to openXfactory and are not decided here. The move cannot land with
 | Condition in the approved rules | Today |
 | --- | --- |
 | Every file of the group has its own digest in the manifest | No. The manifest has one entry for the folder and one for the checker, without digests |
-| The shared files are registered for this family, in a release | Four of the five are in [PR 1430](https://github.com/opensoft/openXfactory/pull/1430), not merged or released. The fifth, `contracts/domain-ontology/core/package.yaml`, has a digest, but its entry does not name this family |
-| The ontology checks run the two fixtures that they keep | No. No workflow or test runs them |
+| The shared files are registered for this family | Four of the five are in [PR 1430](https://github.com/opensoft/openXfactory/pull/1430), not merged. The fifth, `contracts/domain-ontology/core/package.yaml`, has a digest, but its entry does not name this family |
+| A release lists the shared files | No release lists any of the five. The first release under the new release rules will |
+| The ontology checks run the two fixtures that they keep | No. No workflow or test runs them. `scripts/validate-domain-ontology.py` also fails today, because it needs a file that moved to openXdox. That must be fixed first |
 | The release rules allow files in a component | [Approved](https://github.com/opensoft/openXfactory/pull/1431), not built |
 | The move checks exist | [Approved](https://github.com/opensoft/openXfactory/pull/1434), not built |
 | The check of component selections must pass before a merge | Not required yet |
 | No other open change edits the gateway's spec | Met on 2026-12-31. Check again before landing |
 
 The openXfactory change that lands the move will hold the official file list, the list of cases and the
-small program that runs them. I found five things that it needs to know:
+small program that runs them. It needs to know these things:
 
 - **Keep the old spec until the breaking release**, as an old copy like the contracts. One test in
   openXfactory reads it there, together with openDox. In a trial without the spec, only that test
@@ -132,8 +153,12 @@ small program that runs them. I found five things that it needs to know:
 - **The review floor is a copy.** `contracts/review-lane-floor-snapshot.yaml` names the old spec, and
   another repository generates it. The move rules ask to regenerate it there with each move. It stays
   right as long as the old spec stays.
-- **Three more things use old paths**: the nightly health check, the semantic context tests and the
-  openDox test above. They change when the old files go.
+- **Four more things use old paths**: the nightly health check, the semantic context tests, the openDox
+  test above and the ontology checker. The ontology checker needs seven files in
+  `contracts/memory-gateway/`, because the core ontology names them. All four change when the old files go.
+- **One list for the family.** [PR 1430](https://github.com/opensoft/openXfactory/pull/1430) adds
+  `tests/shared_contract_tools/families.yaml`, which counts the openDox test above as a file of this
+  family. Here it stays. The new file list must take over those rows.
 
 ## Files that the search does not find
 

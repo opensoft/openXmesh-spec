@@ -395,7 +395,7 @@ checked_in_openxfactory:
 # 57 examples that no checker or test judges today. They move, are listed as not judged,
 # and never count as passed.
 
-# The checker needs these files to exist or ignores them. It does not check what they say.
+# The checker needs these files to exist. It does not check what they say.
 not_judged_files:
   - examples/memory-gateway/customer-memory-migration-manifest.example.yaml
   - examples/memory-gateway/hermes-gbrain-context-packet-smoke.example.yaml

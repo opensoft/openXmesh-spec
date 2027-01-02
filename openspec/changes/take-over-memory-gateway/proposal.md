@@ -41,9 +41,8 @@ layout, the protection and the order. The [next steps](tasks.md) say what to do 
 
 ## Decided by the owner
 
-- **The contracts move here** (2026-12-31). This confirms the move rules. It replaces the owner's
-  answer in a draft list of openXmesh's work of 2026-12-30, which kept the contracts in openXfactory.
-  That list also gives openXmesh the service to build, and this part has not changed.
+- **The contracts move here** (2026-12-31). This confirms the move rules and replaces an earlier,
+  unpublished answer that kept the contracts in openXfactory. openXmesh still builds the service too.
 
 ## For the owner to decide
 
@@ -61,8 +60,9 @@ layout, the protection and the order. The [next steps](tasks.md) say what to do 
 
 - **openXmesh-spec** gains 45 family files, three shared copies and a manifest that lists what it holds
   for each family.
-- **openXmesh-code** gains the checker, the reference code, two shared copies and a separate lock file
-  for tests with PyYAML. None of these goes into the published package.
+- **openXmesh-code** gains the checker, the reference code, two shared copies, a one-line package file,
+  the code of the new check and a separate lock file for tests with PyYAML. None of these goes into the
+  published package.
 - **openXmesh** gains a check that runs the checker on the selected legs.
 - **openXfactory** changes only in its own later change.
 - **Domain factories and install repositories** change nothing. They keep the paths of their pinned

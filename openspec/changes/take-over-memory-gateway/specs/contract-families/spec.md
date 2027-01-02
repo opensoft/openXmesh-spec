@@ -9,13 +9,14 @@ be the official home, and the manifest and the README of the spec leg SHALL say 
 
 The manifest SHALL record the source commit and digest of each file of the family. Until the move lands,
 each file SHALL equal its source at that commit, except for the restatements that the approved file list
-gives as exact old and new lines. A contract, a schema or an example SHALL NOT have a restatement.
+gives as exact old and new lines. A contract, a schema or an example SHALL NOT have a restatement. A
+change to a recorded commit or digest SHALL need the review of the code owner.
 
 After the move lands, the family's files SHALL be edited only in openXmesh. This SHALL NOT give
 openXmesh a right to approve, dispatch or operate anything, or to change what a domain factory selects.
 
 #### Scenario: Someone improves the copy too early
-- **WHEN** a pull request changes a schema before the move lands, so that it no longer equals its source at the recorded commit
+- **WHEN** a pull request changes a schema before the move lands and keeps its digest in the manifest
 - **THEN** the check refuses the pull request and names the file
 
 #### Scenario: A fix is copied again
@@ -30,7 +31,8 @@ openXmesh a right to approve, dispatch or operate anything, or to change what a 
 
 In each openXmesh repository that holds or selects files of a family, a code owners file SHALL name the
 owner for those files, for the workflows and for itself. The review of a code owner SHALL be required.
-A check that runs the family's checker SHALL be required before a merge.
+This SHALL be in place before the repository gets its first file of a family. Before the move lands, a
+check that runs the family's checker SHALL be required for every merge.
 
 #### Scenario: A schema is changed
 - **WHEN** a pull request changes a schema of the family
@@ -60,10 +62,10 @@ that is missing SHALL make the check fail. It SHALL NOT be skipped.
 ### Requirement: Shared files are registered copies
 
 openXmesh MAY keep a copy of a shared openXfactory file that a held family needs. The manifest in the
-spec leg SHALL list each copy with its path, its digest, the openXfactory release that it comes from and
-the family that needs it. It SHALL list the copy as used here and not owned here. All copies SHALL come
-from one release. A check SHALL refuse a copy that differs from its digest, that is not listed, or that
-no held family needs.
+spec leg SHALL list each copy with its path, its digest, the family that needs it and the openXfactory
+release that it comes from. That release SHALL list the same content. The manifest SHALL list the copy as
+used here and not owned here. All copies SHALL come from one release. A check SHALL refuse a copy that
+differs from its digest, that is not listed, or that no held family needs.
 
 #### Scenario: A shared file is edited here
 - **WHEN** a pull request changes a shared copy and keeps its digest in the manifest
@@ -77,13 +79,14 @@ no held family needs.
 
 The manifest SHALL name each example of a held family that no checker or test judges. The check SHALL
 print their number next to the checker's result, so that a passing run does not look complete. Such an
-example MAY become a case later. A case SHALL NOT become an untested example. An example that is added
-after the move lands SHALL be a case in openXfactory's list of cases.
+example MAY become a case later. After the first copy of the family is merged, the check SHALL refuse a
+pull request that adds an entry to this list. So a case SHALL NOT become an untested example, and a new
+example SHALL be a case in openXfactory's list of cases.
 
 #### Scenario: The checker passes
 - **WHEN** the check reports a passing run for a family that has untested examples
 - **THEN** it also prints how many examples are not judged
 
 #### Scenario: A new example is not tested
-- **WHEN** a pull request adds an example after the move lands and lists it as not judged
+- **WHEN** a pull request adds an example to a held family and lists it as not judged
 - **THEN** the check refuses it
