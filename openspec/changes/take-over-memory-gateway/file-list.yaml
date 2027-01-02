@@ -1,0 +1,459 @@
+# The files of the memory gateway, for the trial move.
+#
+# This is the proposal's list. The copy starts from it. After that, the manifest in the
+# spec leg records the source commit and digest of each file, and checks read the manifest.
+# openXfactory keeps its own official list for the move.
+#
+# Paths are the same in both places, below the folder of the leg in `to`.
+legs:
+  spec: opensoft/openXmesh-spec
+  code: opensoft/openXmesh-code
+
+source:
+  repository: opensoft/openXfactory
+  commit: 2fa9a3002517b18b7032f8aabbc4ba2e4fcee8f3
+state: proposed
+
+# 47 files.
+moves:
+  - path: contracts/memory-gateway/README.md
+    to: spec
+    mode: "100644"
+    sha256: 829d87097aa5891d33cfab620be05a5afb134eb5e7048421e38db2f33c9e8340
+  - path: contracts/memory-gateway/audit-event.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: d19de161ecdc1754ccc0ae2867edeb597a7deb5712547a36a845ac74d8f2163f
+  - path: contracts/memory-gateway/break-glass-profile.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: c70e41e5d6c3d28b4754ddc281676a3704766b7a19c1711a86e88d755a3acd94
+  - path: contracts/memory-gateway/consent-profile.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: 36dfd95aec759e90dd6ea1e2cf68086d66e9475be965f29b1013a2be6cff277e
+  - path: contracts/memory-gateway/context-packet.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: fb6b79522669b498d4ddf05e866a5074e38ef9eaf0533b9b1b7536f36a0390fd
+  - path: contracts/memory-gateway/erasure.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: f6e1a6697983154a363c1a2af1cb5ef3b6143cecb2d8e6b861836d71a5574ec7
+  - path: contracts/memory-gateway/expert-context-packet.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: c0fe035c040388309d65511acb7f5394629bb3b7abc09c37f33379ca323388d4
+  - path: contracts/memory-gateway/expert-knowledge-source.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: 19824d5d43ea124cc6aea1fa34b4696e24a50e542710b985d6e21c25e6219e52
+  - path: contracts/memory-gateway/gateway-request.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: 390a5edbe4885cacbd2ed038fa6edae3d5ca280589af9e396df472f69a77768f
+  - path: contracts/memory-gateway/gateway-response.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: 7304d4d93f0c229de77c987e74b09ac38324cc85a6e526ae89884cdb4ede6bb4
+  - path: contracts/memory-gateway/memory-binding.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: 8d2aa52f35076737e9ba7010bdba142c161851f752502ab352222c512c638250
+  - path: contracts/memory-gateway/migration-manifest.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: a54ca18d72e3b9c667d5cf95bdc91466665b17d93e478610284cdadf87de5912
+  - path: contracts/memory-gateway/promotion-candidate.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: e3c4de20232e14d308a6112e055bf34dc565931fc7f925e9f507fe4ddb97061a
+  - path: contracts/memory-gateway/provider-binding.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: f69f949de842d385397701cb8efae7b6c2282a0b379f671641d32dbb97fddb3a
+  - path: contracts/memory-gateway/provider-mapping.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: 0c849aef3c22e30183fce941992f691134373bc8e7be394f3f64921e6ab1b815
+  - path: contracts/memory-gateway/provider-profile.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: a3b1e9723a524225075488fbf1e6172243cc406e620b1de32f25658f77c3f055
+  - path: contracts/memory-gateway/revocation.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: 34b46ff27c0e12d96868bc73ce2f1b5fdd518fbe7710f146e45aad938988845a
+  - path: contracts/memory-gateway/subject-safety-profile.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: c6b9bee03de1a7d6bf0852f84a2c617298d87cc72a3a3c85c7c8eec3fd644ef4
+  - path: contracts/memory-gateway/usage-event.schema.yaml
+    to: spec
+    mode: "100644"
+    sha256: 976127b9c78605e29c887af17028990aa62f576a26af6ac7514075d315377810
+  - path: contracts/memory-gateway/vocabularies.yaml
+    to: spec
+    mode: "100644"
+    sha256: 56b49073d741a9a7095f9199a3fb1f4e338d7e77899c71b95283abd124829711
+  - path: examples/memory-gateway/README.md
+    to: spec
+    mode: "100644"
+    sha256: 354c2bcc1ba975c9f40abfdf0f05544eeb850e9ec9cdbf63e5cb7b829bf5aa8c
+  - path: examples/memory-gateway/agentmemory-provider-profile.yaml
+    to: spec
+    mode: "100644"
+    sha256: 1f658a0953582ef639745642890e6dcc5b3c2a7a03b8b9f22dea8fa3e92f3189
+  - path: examples/memory-gateway/conformance-fixtures.yaml
+    to: spec
+    mode: "100644"
+    sha256: 3c18a5d859f74b641a7d49ea693a9323e11c72372bb04c432f79369bef5c6c96
+  - path: examples/memory-gateway/customer-memory-migration-manifest.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: ceb118b0ea67aa4e4632ee82604fa8632b546ee2dff869cd0cba679c58a1fdb0
+  - path: examples/memory-gateway/domain-stack-memory-gateway.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: ada8f8972b6fb9881243ddb37c55e01ff174644d006d7b3d641e8fd63c473fce
+  - path: examples/memory-gateway/expert-provider-profiles.yaml
+    to: spec
+    mode: "100644"
+    sha256: db2507bc22fccf82743e86d219ef9d70f631fe73e5ed82ae1a67101468b0f83b
+  - path: examples/memory-gateway/gbrain-provider-profile.yaml
+    to: spec
+    mode: "100644"
+    sha256: dbf822268bb6f6cf7a71493e1a3cd86b08f78ffd2cf6b3b3fbc6a2e34cdcb0fa
+  - path: examples/memory-gateway/hermes-gbrain-context-packet-smoke.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: c3f39c6b52465291439db1e4a7bf7c88702f2b3db27da612bbaf15e9c5830140
+  - path: examples/memory-gateway/hermes-memory-gateway-config.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: dc99b85d45389925452fefb703555b9236af3b989032924e6411efe225471ed6
+  - path: examples/memory-gateway/honcho-provider-profile.yaml
+    to: spec
+    mode: "100644"
+    sha256: bf24ced3200ced7840e716b80f183cd22eb060c1c6ee3472ad3e507a0123a17a
+  - path: examples/memory-gateway/local-postgres-provider-profile.yaml
+    to: spec
+    mode: "100644"
+    sha256: 157d1b07a82ca35ec3cef5392c5b84d62d94e4de50a4440745ada9db5aa97b2a
+  - path: examples/memory-gateway/medx-break-glass.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: f6513568259ad11dd2fdd1e247aa55ef34e5e8577f99c7333621e6179fa96c0f
+  - path: examples/memory-gateway/medx-omnigent-diagnostic-reviewer-context.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: 0d8192fa78e4cc38d4551c1cb05804faf999e38e7a0efcf7f0dcd46a501f8b9d
+  - path: examples/memory-gateway/medx-patient-context-packet.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: 8854a281eea8b55cb4b1f7eae45abd024039ef0adeca8e918880e7c2243542e8
+  - path: examples/memory-gateway/memory-binding.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: 56034e5fa16c8a34ef67065f0890ccaa762da76ebb930231a6ed2cc0c57f8100
+  - path: examples/memory-gateway/omnigent-expert-context-smoke.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: 8d4773b4eda5174c2e4cfa10466ec5f00a6236558ee1232bfb15f51dff1ae741
+  - path: examples/memory-gateway/opsx-managed-system-context-packet.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: 086bcf8b5fecbf7541b78938bfc304796905b3c0c1f97e13bb790f52e473d8ee
+  - path: examples/memory-gateway/opsx-runbook-expert-context.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: a57531a1ef4b3b4c426cacb52ef997958104111b7c2d3557bed678d63d96b6f7
+  - path: examples/memory-gateway/provider-bindings.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: af381904f4b8fdde8a84fa1fb98c3b8eac76e5c8d10ab153445a8b89f3ee9e48
+  - path: examples/memory-gateway/provider-mappings.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: 0382ef9725d5d6cab8fce114ec1e3779c5a97a2adcb17f63795b67fd2078b68f
+  - path: examples/memory-gateway/provider-route-swap-smoke.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: 13a37f301e4d887b117a1b33e22fb64a6f1c904fd16a40e65c2a1646f2c2ed5d
+  - path: examples/memory-gateway/semantic-context-packet.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: 2e6f42edd37b39ca538232c14a817dfc7684c467c455142c9d6fed20f4aae8a4
+  - path: examples/memory-gateway/subject-safety.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: 15b69c939ccf7249d29a0781de51d05de2c21e6f53012120d82efe137cc3df04
+  - path: examples/memory-gateway/xfactory-memory-tool-surface.example.yaml
+    to: spec
+    mode: "100644"
+    sha256: 5ba48a4c81708de566208805eac8f7eaa1eccaf76b608f997319af7d1bf5b0c4
+  - path: openspec/specs/memory-gateway/spec.md
+    to: spec
+    mode: "100644"
+    sha256: bbe6e26e095a3fef891e5efddd2493a3d686f1fc6af85b439e1f461364b82d5e
+  - path: scripts/validate-memory-gateway.py
+    to: code
+    mode: "100755"
+    sha256: 5acbd5bc3d4fdeed169c7410a1773a29d6876e95daad1568a03205bf52ae607f
+  - path: xfactory/memory_gateway.py
+    to: code
+    mode: "100644"
+    sha256: dac76ca4a15db3b0e77d20beecf89ec45c975207c99ea9b0f50ea3d83fca25fc
+
+# Only the way the checker finds files changes. Every other file is copied unchanged.
+restatements:
+  - path: scripts/validate-memory-gateway.py
+    line: 23
+    old: |
+      ROOT = Path(__file__).resolve().parents[1]
+    new: |
+      ROOT = (CODE_ROOT := Path(__file__).resolve().parents[1]).parent / "spec"
+  - path: scripts/validate-memory-gateway.py
+    line: 34
+    old: |2
+              "ontology_validator", ROOT / "scripts" / "validate-domain-ontology.py")
+    new: |2
+              "ontology_validator", CODE_ROOT / "scripts" / "validate-domain-ontology.py")
+  - path: scripts/validate-memory-gateway.py
+    line: 493
+    old: |2
+                  if not (ROOT / str(executed_by)).exists():
+    new: |2
+                  if not any((base / str(executed_by)).exists() for base in (ROOT, CODE_ROOT)):
+  - path: scripts/validate-memory-gateway.py
+    line: 515
+    old: |2
+          sys.path.insert(0, str(ROOT))
+    new: |2
+          sys.path.insert(0, str(CODE_ROOT))
+
+stays:
+  - path: tests/domain_profile/test_memory_gateway_roster.py
+    reason: Tests openDox against the spec, so it covers two components. It reads the spec at its old path.
+  - path: docs/architecture/memory-gateway.md
+    reason: Part of the linked set of architecture diagrams.
+  - path: docs/customer-memory-gateway-architecture.md
+    reason: Architecture text about several components. It is not a contract, an example or a spec.
+
+# openXmesh keeps a registered copy of each of these.
+shared:
+  - path: scripts/validate-domain-ontology.py
+    to: code
+    reason: The checker imports its list of reserved field names.
+  - path: scripts/test-semantic-context.py
+    to: code
+    reason: One fixture names it, and the checker requires that it exists. It keeps running only in openXfactory.
+  - path: contracts/domain-ontology/core/package.yaml
+    to: spec
+    reason: Two examples pin its digest.
+  - path: contracts/domain-ontology/examples/pilots/medx/package.yaml
+    to: spec
+    reason: Two examples pin its digest.
+  - path: contracts/domain-ontology/examples/negative/binding-package-mismatch.yaml
+    to: spec
+    reason: One fixture names it, and the checker requires that it exists.
+
+only_names_the_family:
+  - reason: Exact copy of a list that another repository generates. It names the old spec, so it changes only when the old spec goes.
+    paths:
+      - contracts/review-lane-floor-snapshot.yaml
+  - reason: History of changes, features, health reports and ideas. It stays where it was written.
+    paths:
+      - openspec/changes/
+      - specs/
+      - health/
+      - ideation/
+  - reason: Lists of openXfactory contracts, releases, specs or checks. The landing change updates them where needed.
+    paths:
+      - README.md
+      - contracts/CHANGELOG.md
+      - contracts/README.md
+      - contracts/manifest.yaml
+      - docs/archive-record-discrepancies.md
+      - docs/domain-neutralization-candidate-register.md
+      - docs/opendox-carve-manifest.yaml
+      - tests/sequenced_after/corpus-ledger.yaml
+  - reason: Contracts, schemas, examples and specs of other groups that refer to the gateway.
+    paths:
+      - contracts/domain-ontology/README.md
+      - contracts/domain-ontology/core/concepts.yaml
+      - contracts/domain-ontology/core/relations.yaml
+      - contracts/domain-ontology/core/retained/0.1.0/concepts.yaml
+      - contracts/domain-ontology/core/retained/0.1.0/relations.yaml
+      - contracts/domain-ontology/core/retained/1.0.0/concepts.yaml
+      - contracts/domain-ontology/core/retained/1.0.0/relations.yaml
+      - contracts/schemas/consent-instrument.schema.yaml
+      - contracts/schemas/xfactory-domain-stack.schema.yaml
+      - examples/consent-instrument/consent-instrument-portal-acceptance.example.yaml
+      - openspec/specs/avatar-client-runtime/spec.md
+      - openspec/specs/consent-instrument/spec.md
+      - openspec/specs/shared-contract-ownership/spec.md
+  - reason: Guides and diagrams that explain several components.
+    paths:
+      - docs/architecture/README.md
+      - docs/architecture/full-system.md
+      - docs/architecture/inside-xmesh.md
+      - docs/architecture/omniworker.md
+      - docs/architecture/workflow-gates.md
+      - docs/customer-hermes-memory-model.md
+      - docs/customer-memory-fill-maintenance-taxonomy.md
+      - docs/domain-factory-starter-pack.md
+      - docs/domain-ontology-adoption-handoff.md
+      - docs/domain-ontology-pilot-report.md
+      - docs/domain-ontology-semantic-decisions.md
+      - docs/knowledge-lifecycle-model.md
+      - docs/xfactory-domain-factory-model.md
+  - reason: Checks and tools for domain factories or for the whole repository. Some of them use old paths, which keep working until the breaking release.
+    paths:
+      - scripts/apply-domain-starter.py
+      - scripts/doc_health/preflight.py
+      - scripts/validate-domain-factory.py
+  - reason: Tests and code of other groups that mention the gateway in a name or a comment.
+    paths:
+      - tests/avatar_runtime/test_consent_revocation.py
+      - tests/carve_manifest/test_carve_manifest.py
+      - tests/ideation-dashboard/test_doxbench_status_exemption.py
+      - tests/notebooklm/test_sync_notebooklm_books.py
+      - xfactory/avatar_runtime/consent.py
+      - xfactory/avatar_runtime/telemetry.py
+
+# 21 cases: 15 example files and 6 packets inside the fixture list.
+accepted_cases:
+  - path: examples/memory-gateway/agentmemory-provider-profile.yaml
+    damage: remove provider_profile.adapter
+    refused_because: "examples/memory-gateway/agentmemory-provider-profile.yaml provider_profile missing adapter"
+  - path: examples/memory-gateway/conformance-fixtures.yaml
+    damage: remove the fixture minor_denied_missing_guardian_authority
+    refused_because: "conformance fixture missing minor_denied_missing_guardian_authority"
+  - path: examples/memory-gateway/domain-stack-memory-gateway.example.yaml
+    damage: remove memory_gateway.conformance_tier
+    refused_because: "domain stack example must declare M0 conformance"
+  - path: examples/memory-gateway/expert-provider-profiles.yaml
+    damage: remove source_authority from the first provider
+    refused_because: "expert provider medx_root_truth_db_v1 missing source_authority"
+  - path: examples/memory-gateway/gbrain-provider-profile.yaml
+    damage: remove provider_profile.adapter
+    refused_because: "examples/memory-gateway/gbrain-provider-profile.yaml provider_profile missing adapter"
+  - path: examples/memory-gateway/honcho-provider-profile.yaml
+    damage: remove provider_profile.adapter
+    refused_because: "examples/memory-gateway/honcho-provider-profile.yaml provider_profile missing adapter"
+  - path: examples/memory-gateway/local-postgres-provider-profile.yaml
+    damage: remove provider_profile.adapter
+    refused_because: "examples/memory-gateway/local-postgres-provider-profile.yaml provider_profile missing adapter"
+  - path: examples/memory-gateway/medx-break-glass.example.yaml
+    damage: remove break_glass_profile.max_ttl_seconds
+    refused_because: "medx break-glass example missing max_ttl_seconds"
+  - path: examples/memory-gateway/medx-omnigent-diagnostic-reviewer-context.example.yaml
+    damage: add an undeclared field to the packet
+    refused_because: "medx-omnigent-diagnostic-reviewer-context.example.yaml expert_context_packet schema: expert_context_packet: Additional properties are not allowed ('undeclared_field' was unexpected)"
+  - path: examples/memory-gateway/medx-patient-context-packet.example.yaml
+    damage: add an undeclared field to the packet
+    refused_because: "medx-patient-context-packet.example.yaml context_packet schema: context_packet: Additional properties are not allowed ('undeclared_field' was unexpected)"
+  - path: examples/memory-gateway/memory-binding.example.yaml
+    damage: remove derived_from from the first binding
+    refused_because: "examples/memory-gateway/memory-binding.example.yaml (domain) derived_from must be memory_boundary"
+  - path: examples/memory-gateway/opsx-managed-system-context-packet.example.yaml
+    damage: add an undeclared field to the packet
+    refused_because: "opsx-managed-system-context-packet.example.yaml context_packet schema: context_packet: Additional properties are not allowed ('undeclared_field' was unexpected)"
+  - path: examples/memory-gateway/opsx-runbook-expert-context.example.yaml
+    damage: add an undeclared field to the packet
+    refused_because: "opsx-runbook-expert-context.example.yaml expert_context_packet schema: expert_context_packet: Additional properties are not allowed ('undeclared_field' was unexpected)"
+  - path: examples/memory-gateway/provider-bindings.example.yaml
+    damage: remove issued_to_gateway_only from every grant
+    refused_because: "provider bindings must include gateway-only grants"
+  - path: examples/memory-gateway/semantic-context-packet.example.yaml
+    damage: add an undeclared field to the packet
+    refused_because: "semantic-context-packet.example.yaml context_packet schema: context_packet: Additional properties are not allowed ('undeclared_field' was unexpected)"
+refused_cases:
+  - fixture: semantic_context_digest_mismatch_rejected
+    refused_because: "package_pin xf/medx@aaaaaaaaaaaa... does not resolve to any package manifest under contracts/domain-ontology; a pin that resolves nowhere fails closed"
+  - fixture: semantic_context_unpinned_package_rejected
+    refused_because: "kernel_pin lacks an exact digest; an unpinned package fails closed"
+  - fixture: semantic_context_retired_package_rejected
+    refused_because: "semantic_context package lifecycle 'retired' rejected before provider I/O"
+  - fixture: semantic_context_cross_purpose_rejected
+    refused_because: "semantic_context purpose differs from the packet purpose; cross-purpose reuse requires a new packet"
+  - fixture: semantic_context_unrestricted_corpus_refused
+    refused_because: "semantic_context term_subset is empty; an unrestricted ontology corpus is never issued"
+  - fixture: semantic_inference_cannot_authorize
+    refused_because: "packet carries authority-named key 'grant'; semantic context never grants"
+
+# These belong to the ontology checks, which stay in openXfactory. They run only by hand today.
+checked_in_openxfactory:
+  - fixture: semantic_context_tenant_binding_mismatch_rejected
+    names: contracts/domain-ontology/examples/negative/binding-package-mismatch.yaml
+    checker: scripts/validate-domain-ontology.py
+  - fixture: semantic_context_provider_replacement_stable
+    names: scripts/test-semantic-context.py
+    checker: scripts/test-semantic-context.py
+
+# 57 examples that no checker or test judges today. They move, are listed as not judged,
+# and never count as passed.
+
+# The checker needs these files to exist. It does not check what they say.
+not_judged_files:
+  - examples/memory-gateway/customer-memory-migration-manifest.example.yaml
+  - examples/memory-gateway/hermes-gbrain-context-packet-smoke.example.yaml
+  - examples/memory-gateway/hermes-memory-gateway-config.example.yaml
+  - examples/memory-gateway/omnigent-expert-context-smoke.example.yaml
+  - examples/memory-gateway/provider-mappings.example.yaml
+  - examples/memory-gateway/provider-route-swap-smoke.example.yaml
+  - examples/memory-gateway/subject-safety.example.yaml
+  - examples/memory-gateway/xfactory-memory-tool-surface.example.yaml
+
+# These fixtures describe a situation and its result in words. Nothing runs them.
+not_judged_descriptions:
+  - read_denied_missing_consent
+  - read_denied_withdrawn_consent
+  - write_denied_missing_source_refs
+  - write_denied_secret_like_content
+  - promotion_denied_without_deidentification
+  - promotion_denied_without_required_review
+  - context_packet_created_with_trace
+  - provider_binding_denies_layer
+  - provider_binding_denies_operation
+  - provider_binding_denies_client
+  - provider_binding_denies_subject_scope
+  - minor_denied_missing_guardian_authority
+  - minor_degrades_prohibited_personalization
+  - usage_event_emitted_for_context_packet
+  - budget_hard_limit_denies_expensive_operation
+  - migration_dual_write_routes_source_and_target
+  - migration_shadow_read_compares_routes
+  - migration_cutover_preserves_operation_name
+  - migration_rollback_restores_previous_route
+  - provider_profile_missing_required_companion
+  - provider_profile_unsupported_operation
+  - provider_profile_prohibited_content
+  - expert_context_packet_created
+  - expert_knowledge_denied_uncited
+  - expert_knowledge_degraded_stale
+  - expert_db_migration_shadow_read
+  - threat_overbroad_packet_request_denied
+  - threat_purpose_gaming_break_glass_denied
+  - threat_confused_deputy_denied
+  - threat_worker_bypass_denied_by_credential_absence
+  - threat_memory_laundering_denied
+  - threat_cross_tenant_namespace_residue_denied
+  - caller_identity_denied_unattributable
+  - diagnostic_credential_scope_read_only_non_production
+  - worker_identity_provider_credential_absence
+  - fail_mode_write_fail_closed_gateway_outage
+  - fail_mode_read_degrades_to_cached_packet
+  - fail_mode_read_denies_without_cache
+  - break_glass_minimal_packet
+  - break_glass_denied_undeclared_workflow
+  - packet_leash_ttl_expiry_reruns_rails
+  - packet_leash_cross_purpose_rejected
+  - packet_leash_worker_memory_redaction_violation
+  - erasure_provider_side_delete_with_confirmations
+  - erasure_denies_unsupported_policy_constrained_subject
+  - revocation_does_not_claim_erasure
+  - consent_rail_records_profile_version
+  - consent_change_is_audited
+  - consent_backing_store_swap_does_not_change_contract
